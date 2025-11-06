@@ -130,7 +130,7 @@ export function ContactSection() {
             {/* Resume Download Button */}
             <div className="mt-2">
               <a
-                href="/Resume-Rohan_Srivastava.pdf"
+                href="/Resume_Rohan_Srivastava_Main.pdf"
                 download
                 className="flex items-center justify-center gap-2 w-full p-4 rounded-lg bg-green-500/10 hover:bg-green-500/20 border border-green-500/20 hover:border-green-500/40 transition-all duration-300 text-green-400 hover:text-green-300"
               >

@@ -9,11 +9,11 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
-    role: "Full Stack Blockchain Developer",
-    company: "Kalp Studio (Mai Labs)",
-    period: "Dec 2022 - Present",
+    role: "Full Stack Engineer",
+    company: "Kalp Digital Infra (Kalp Studio)",
+    period: "Jan 2025 - Present",
     description:
-      "Token Money Magnet App (WION): Developed TMM token and Airdrop smart contracts (Golang). Integrated into Nest.js backend. \nAPI Gateway (Kalp Studio): Developed microservice to extract solidity-like ABI.json using Express.js and Golang. Integrated fabric-network + Hashicorp Vault for identity management.\nNotification Engine: High throughput notification service using TypeScript, Node.js, MongoDB, and RabbitMQ.\nLeadership: Currently leading DApp development team of 5 members.",
+      "Token Money Magnet App (WION): Developed TMM token and Airdrop smart contracts (Golang). Integrated into Nest.js backend. \nAPI Gateway (Kalp Studio): Developed microservice to extract solidity-like ABI.json using Express.js and Golang. Integrated fabric-network + Hashicorp Vault for identity management.\nBUILD: Organized and presented at hackathons and events in Noida and Chandigarh, showcasing Kalp Studio capabilities and fostering developer engagement.\nBYOD and Behind the Studio: Hosted two YouTube series, focused on dApp development tutorials and discussions on blockchain and AI advancements.\nLeadership: Team lead of a 5 man blockchain / backend team.",
     technologies: [
       "Node.js",
       "NestJS",
@@ -30,6 +30,29 @@ export const experiences: Experience[] = [
       "RabbitMQ",
     ],
     logo: "/images/companies/kalp-studio.jpeg",
+  },
+  {
+    role: "Full Stack Blockchain Developer",
+    company: "Mai Labs (Formally P2E Pro)",
+    period: "Dec 2022 - Jan 2025",
+    description:
+      "Notification Engine: High throughput notification service using TypeScript, Node.js, MongoDB, and RabbitMQ.\nNFT Marketplace (Niftiq): backend and smart contracts, initially in Solidity, later migrated to chaincode in Golang on Kalptantra blockchain, enabling users to mint, buy, and sell NFTs securely with backend integrations using Node.js, NestJS, and Postgres..\nLeadership: Team lead of a 5 man blockchain / backend team that handled smart contract creation as well as backend development for products we created and external clients.",
+    technologies: [
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "TypeScript",
+      "Golang",
+      "Solidity",
+      "Foundry",
+      "Hardhat",
+      "Smart Contracts",
+      "MongoDB",
+      "Postgres",
+      "MongoDB",
+      "RabbitMQ",
+    ],
+    logo: "/images/companies/mai.jpg",
   },
   {
     role: "Blockchain Software Engineer",
