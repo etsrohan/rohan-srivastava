@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Rohan Srivastava — Senior Golang Developer resume">
+    <title>Rohan Srivastava — Senior Golang Developer</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #172b3f;
+        --body: #283949;
+        --muted: #526476;
+        --accent: #126b73;
+        --rule: #cbd8dc;
+        --paper: #ffffff;
+        --canvas: #e9eef0;
+      }
+
+      * { box-sizing: border-box; }
+
+      html { background: var(--canvas); }
+
+      body {
+        margin: 0;
+        color: var(--body);
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        font-size: 10.2pt;
+        line-height: 1.42;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .resume {
+        width: 8.5in;
+        min-height: 11in;
+        margin: 28px auto;
+        padding: 0.52in 0.62in 0.48in;
+        background: var(--paper);
+        box-shadow: 0 8px 28px rgb(23 43 63 / 12%);
+      }
+
+      header {
+        border-top: 4px solid var(--accent);
+        padding-top: 13px;
+        margin-bottom: 14px;
+      }
+
+      h1 {
+        margin: 0;
+        color: var(--ink);
+        font-size: 26pt;
+        font-weight: 700;
+        letter-spacing: -0.7px;
+        line-height: 1.03;
+      }
+
+      .headline {
+        margin: 5px 0 9px;
+        color: var(--accent);
+        font-size: 12pt;
+        font-weight: 700;
+        letter-spacing: 0.2px;
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 3px 10px;
+        color: var(--muted);
+        font-size: 8.45pt;
+        line-height: 1.45;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+        overflow-wrap: anywhere;
+      }
+
+      .contact a { color: var(--ink); }
+
+      section { margin-top: 15px; }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 6px;
+        color: var(--accent);
+        font-size: 9.4pt;
+        font-weight: 700;
+        line-height: 1.15;
+        text-transform: uppercase;
+      }
+
+      h2::after {
+        height: 1px;
+        flex: 1;
+        background: var(--rule);
+        content: "";
+      }
+
+      p { margin: 0; }
+
+      .summary {
+        color: var(--body);
+        font-size: 10.2pt;
+        line-height: 1.42;
+      }
+
+      .skills {
+        display: grid;
+        gap: 3px;
+      }
+
+      .skill-line { line-height: 1.38; }
+      .skill-line strong { color: var(--ink); }
+
+      .role {
+        margin: 0 0 12px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .role-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 2px;
+      }
+
+      h3 {
+        margin: 0;
+        color: var(--ink);
+        font-size: 10.3pt;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      .date {
+        flex: 0 0 auto;
+        color: var(--muted);
+        font-size: 8.5pt;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+
+      .company {
+        margin-bottom: 3px;
+        color: var(--accent);
+        font-size: 8.8pt;
+        font-weight: 700;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 15px;
+      }
+
+      li {
+        margin: 0 0 3px;
+        padding-left: 1px;
+        line-height: 1.4;
+      }
+
+      li::marker { color: var(--accent); }
+
+      .compact-section { margin-top: 15px; }
+      .compact-section h2 { margin-bottom: 5px; }
+
+      .education-line {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .education-line strong { color: var(--ink); }
+
+      .project { margin: 0 0 5px; }
+      .project strong { color: var(--ink); }
+      .project a, .publication a { color: var(--accent); text-decoration: underline; text-decoration-color: #9ab9bc; text-underline-offset: 2px; }
+
+      .publication { margin: 0 0 5px; }
+      .credentials { color: var(--body); }
+
+      .page-break { break-before: page; page-break-before: always; }
+
+      @page {
+        size: Letter;
+        margin: 0;
+      }
+
+      @media print {
+        html, body { background: var(--paper); }
+        body { font-size: 10.2pt; }
+        .resume {
+          width: auto;
+          min-height: 0;
+          margin: 0;
+          padding: 0.52in 0.62in 0.48in;
+          box-shadow: none;
+        }
+        a { color: inherit; }
+        .page-break { break-before: page; page-break-before: always; }
+      }
+
+      @media screen and (max-width: 700px) {
+        .resume {
+          width: auto;
+          min-height: 0;
+          margin: 0;
+          padding: 30px 24px;
+          box-shadow: none;
+        }
+        h1 { font-size: 23pt; }
+        .role-heading { align-items: flex-start; gap: 6px; }
+        .date { white-space: normal; text-align: right; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="resume">
+      <header>
+        <h1>Rohan Srivastava</h1>
+        <p class="headline">Senior Golang Developer</p>
+        <div class="contact" aria-label="Contact and professional profiles">
+          <span>Noida, India</span>
+          <a href="mailto:etsrohan@gmail.com">etsrohan@gmail.com</a>
+          <a href="https://linkedin.com/in/etsrohan">linkedin.com/in/etsrohan</a>
+          <a href="https://github.com/etsrohan">github.com/etsrohan</a>
+          <a href="https://rohan-srivastava.vercel.app/">rohan-srivastava.vercel.app</a>
+        </div>
+      </header>
+
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Professional Summary</h2>
+        <p class="summary">Software engineer with 5+ years of experience building Go services, APIs, and blockchain-enabled products. Hands-on with Gin, GORM, PostgreSQL, event-driven systems, cloud deployments, and cross-functional technical leadership. Also experienced across Node.js, NestJS, TypeScript, and Solidity.</p>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical Skills</h2>
+        <div class="skills">
+          <p class="skill-line"><strong>Backend:</strong> Go, Gin, GORM, REST APIs, PostgreSQL, Node.js, NestJS, TypeScript</p>
+          <p class="skill-line"><strong>Data &amp; Infrastructure:</strong> RabbitMQ, MongoDB, Redis, Docker, GCP (Cloud Run, Pub/Sub, Cloud Storage, Secret Manager), AWS, GitHub Actions, CI/CD</p>
+          <p class="skill-line"><strong>Blockchain:</strong> Hyperledger, Kalptantra, Go chaincode, Solidity, Ethereum, smart contracts</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Professional Experience</h2>
+
+        <article class="role">
+          <div class="role-heading">
+            <h3>Lead Golang Developer</h3>
+            <span class="date">Nov 2025 – Present</span>
+          </div>
+          <p class="company">Aubergine Solutions <span aria-hidden="true">|</span> Client: AlignMT AI</p>
+          <ul>
+            <li>Design Go services, APIs, and PostgreSQL schemas for a healthcare AI governance platform using Gin, GORM, and a layered controller/service/repository architecture.</li>
+            <li>Build Slack and Microsoft Teams OAuth integrations, notifications, messaging, and webhooks; support cross-department tasks and discussions with Cloud Storage PDF uploads.</li>
+            <li>Deploy and operate services with Cloud Run, Pub/Sub, and Secret Manager; maintain GitHub Actions workflows and lead code reviews and mentoring.</li>
+            <li>Use Claude Code and Zed for AI-assisted testing and code-review workflows.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <div class="role-heading">
+            <h3>Fullstack Engineer</h3>
+            <span class="date">Feb 2025 – Nov 2025</span>
+          </div>
+          <p class="company">Kalp Digital Infra</p>
+          <ul>
+            <li>Led a five-person blockchain and backend team; built an API Gateway that parses smart-contract ABIs and exposes REST endpoints.</li>
+            <li>Built NFT Creator, Token Studio, and KS Wallet microservices with Go, Node.js/NestJS, and Docker, including custodial, non-custodial, and MPC wallet flows.</li>
+            <li>Delivered WION TMM blockchain points and USDT transfer capabilities; led developer workshops and hosted BYOD and Behind the Studio.</li>
+          </ul>
+        </article>
+
+      </section>
+
+      <div class="page-break" aria-hidden="true"></div>
+
+      <section aria-labelledby="continued-heading">
+        <h2 id="continued-heading">Professional Experience (Continued)</h2>
+        <article class="role">
+          <div class="role-heading">
+            <h3>Fullstack Engineer</h3>
+            <span class="date">Dec 2022 – Jan 2025</span>
+          </div>
+          <p class="company">Mai Labs <span aria-hidden="true">(formerly P2E Pro)</span></p>
+          <ul>
+            <li>Led a five-person backend and blockchain team and built a notification engine using RabbitMQ, MongoDB, Socket.IO, AWS SES, and Twilio.</li>
+            <li>Migrated Niftiq marketplace contracts from Solidity to Go chaincode on Kalptantra; developed Go chaincode and full-stack services for MyIPR ownership certificates.</li>
+          </ul>
+        </article>
+
+        <h2 id="earlier-heading">Earlier Experience</h2>
+
+        <article class="role">
+          <div class="role-heading">
+            <h3>Blockchain Software Engineer (Contract)</h3>
+            <span class="date">Apr 2022 – Dec 2022</span>
+          </div>
+          <p class="company">GradientFi</p>
+          <ul>
+            <li>Led the blockchain team on stablecoin collateral, a peer-to-peer Matcher Protocol, liquidity pools, and atomic settlement.</li>
+            <li>Applied Slither and Mythril in Solidity security-analysis workflows.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <div class="role-heading">
+            <h3>Blockchain Engineer</h3>
+            <span class="date">Apr 2022 – Aug 2022</span>
+          </div>
+          <p class="company">NonceBlox</p>
+          <ul>
+            <li>Developed Solidity smart contracts for Arcade Network, Chumbi Valley, and Apex Athletes.</li>
+            <li>Implemented an ERC-1155-to-ERC-721 lifecycle and integrated contracts with React.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <div class="role-heading">
+            <h3>Blockchain Engineer</h3>
+            <span class="date">Aug 2021 – Apr 2022</span>
+          </div>
+          <p class="company">NexG Exuberant Solutions</p>
+          <ul>
+            <li>Built Ethereum testnet attribute-based access control, EV-charging integration, and token-wallet features using Python, FastAPI, and Django.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="compact-section" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="education-line">
+          <p><strong>B.S. in Electrical Engineering</strong> · Purdue University · Dean’s List, three semesters</p>
+          <span class="date">Dec 2018</span>
+        </div>
+      </section>
+
+      <section class="compact-section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Selected Projects</h2>
+        <p class="project"><strong>Metafinity Games</strong> — Co-created 9 Unity games published on Google Play; built and maintained the project website with Next.js, React Three Fiber, Vercel, and Firebase. <a href="https://metafinity.space/">metafinity.space</a></p>
+        <p class="project"><strong>Cryptonians</strong> — Built an NFT collection with Solidity/Hardhat and a Next.js frontend. <a href="https://cryptonians-frontend.vercel.app/">View project</a></p>
+      </section>
+
+      <section class="compact-section" aria-labelledby="publication-heading">
+        <h2 id="publication-heading">Selected Publication</h2>
+        <p class="publication"><a href="https://medium.com/kalpstudio/kalp-dlt-airdrop-fails-understanding-chaincode-state-isolation-and-batch-transfers-a59c23a46ec7">Kalp DLT Airdrop Fails? Understanding Chaincode State Isolation and Batch Transfers</a> · Kalp Studio, 2025</p>
+      </section>
+
+      <section class="compact-section" aria-labelledby="credentials-heading">
+        <h2 id="credentials-heading">Certification</h2>
+        <p class="credentials">10X Engineer, Aubergine Solutions (2026) · IELTS General 8.5 (2024)</p>
+      </section>
+    </main>
+  </body>
+</html>
