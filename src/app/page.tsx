@@ -7,7 +7,24 @@ import HeroBust from "./hero-bust";
 import { articles, certifications, experience, profile, sections, skillGroups, videos, work } from "./portfolio-content";
 import { ActionLink, PortfolioMotion } from "./portfolio-motion";
 import SectionMenu from "./section-menu";
+import { siteUrl } from "./site-info";
 import VideoCard from "./video-card";
+
+const profilePage = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: siteUrl.href,
+  name: `${profile.name} | ${profile.title}`,
+  mainEntity: {
+    "@type": "Person",
+    "@id": new URL("#rohan-srivastava", siteUrl).href,
+    name: profile.name,
+    jobTitle: profile.title,
+    description: profile.summary,
+    url: siteUrl.href,
+    sameAs: [profile.linkedin, profile.github, profile.medium, profile.x],
+  },
+};
 
 function SectionHeading({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
@@ -88,8 +105,17 @@ function Certifications() {
         Engineering, English proficiency, and verified academic credentials.
       </SectionHeading>
       <ul className="certification-grid">
-        {certifications.map(({ title, category, action, href }) => (
+        {certifications.map(({ title, category, action, href, preview, previewAlt }) => (
           <li key={href}>
+            <div className="certification-preview">
+              <Image
+                src={preview}
+                alt={previewAlt}
+                width={640}
+                height={400}
+                sizes="(max-width: 700px) calc(100vw - 80px), (max-width: 1440px) 30vw, 400px"
+              />
+            </div>
             <p className="eyebrow">{category}</p>
             <h3>{title}</h3>
             <ExternalLink className="text-link" href={href} aria-label={`${action}: ${title}`}>
@@ -113,9 +139,9 @@ function SelectedWork() {
           <article className="study-card" key={item.image}>
             <Image
               src={`/images/work/${item.image}.webp`}
-              alt=""
-              width={960}
-              height={540}
+              alt={item.imageAlt}
+              width={1280}
+              height={720}
               sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1440px) calc(46vw - 10px), 650px"
             />
             <div className="study-copy">
@@ -135,6 +161,7 @@ function SelectedWork() {
 export default function Home() {
   return (
     <PortfolioMotion>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePage).replace(/</g, "\\u003c") }} />
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="mobile-header">
         <a className="brand" href="#top">ROHAN SRIVASTAVA</a>
